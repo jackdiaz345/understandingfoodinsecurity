@@ -9,61 +9,86 @@
 </head>
 <body>
 
-    <header class="hero">
-        <h1>Understanding Food Insecurity</h1>
+<header class="hero">
+    <h1>Understanding Food Insecurity</h1>
 
-        <p>
-            Explore the political, economic, and social factors that contribute
-            to food insecurity in the United States.
-        </p>
-    </header>
+    <p>
+        Explore the political, economic, and social factors that contribute
+        to food insecurity in the United States.
+    </p>
+</header>
 
-    <main>
+<main>
 
-        <div class="card">
-            <h2>What is Food Insecurity?</h2>
+    <div class="card" onclick="toggleCard(this)">
+        <h2>What is Food Insecurity?</h2>
+
+        <div class="hidden-content">
             <p>
-                Learn what food insecurity is and why it affects millions of Americans.
+                Food insecurity is the lack of consistent access to enough
+                affordable, nutritious food for an active and healthy life.
+            </p>
+
+            <p>
+                In Bergen County, New Jersey, an estimated 93,390 people,
+                or 9.8% of the population, experienced food insecurity in 2023.
             </p>
         </div>
+    </div>
 
-        <div class="card">
-            <h2>Historical & Economic Causes</h2>
+    <div class="card" onclick="toggleCard(this)">
+        <h2>Historical & Economic Causes</h2>
+
+        <div class="hidden-content">
             <p>
-                Explore deregulation, privatization, corporate consolidation,
-                and their effects on food access.
+                Click through the concepts below to explore how economic systems,
+                consolidation, and policy decisions influence food access.
+            </p>
+
+            <ul>
+                <li>Neoliberal Economic Policies</li>
+                <li>Corporate Consolidation</li>
+                <li>Decline of Local Businesses</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="card" onclick="toggleCard(this)">
+        <h2>Food Deserts</h2>
+
+        <div class="hidden-content">
+            <p>
+                Food deserts are areas where residents have limited access to
+                affordable and nutritious food.
             </p>
         </div>
+    </div>
 
-        <div class="card">
-            <h2>Food Deserts</h2>
+    <div class="card" onclick="toggleCard(this)">
+        <h2>Historical Racism & Segregation</h2>
+
+        <div class="hidden-content">
             <p>
-                Understand how geography and access influence food insecurity.
+                Historical policies such as redlining and segregation continue
+                to influence neighborhood investment and food access today.
             </p>
         </div>
+    </div>
 
-        <div class="card">
-            <h2>Historical Racism & Segregation</h2>
+    <div class="card" onclick="toggleCard(this)">
+        <h2>Systems Map</h2>
+
+        <div class="hidden-content">
             <p>
-                Learn how redlining and segregation continue to affect food access.
+                Soon this section will contain an interactive map showing
+                how historical and economic factors connect together.
             </p>
         </div>
+    </div>
 
-        <div class="card">
-            <h2>Systems Map</h2>
+    <div class="card" onclick="toggleCard(this)">
+        <h2>Resources & Solutions</h2>
+
+        <div class="hidden-content">
             <p>
-                See how political, economic, and social factors connect together.
-            </p>
-        </div>
-
-        <div class="card">
-            <h2>Resources & Solutions</h2>
-            <p>
-                Explore possible solutions and community resources.
-            </p>
-        </div>
-
-    </main>
-
-</body>
-</html>
+                Learn about food assistance programs, 
