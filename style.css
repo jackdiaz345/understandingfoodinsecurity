@@ -81,3 +81,15 @@ main {
         font-size: 1rem;
     }
 }
+.hidden-content{
+    max-height:0;
+    overflow:hidden;
+    opacity:0;
+    transition:all .5s ease;
+}
+
+.card.open .hidden-content{
+    max-height:1000px;
+    opacity:1;
+    margin-top:15px;
+}
